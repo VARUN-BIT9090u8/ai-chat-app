@@ -2,8 +2,7 @@
 
 A fully featured AI chat application powered by  API.
 
-🔗 **Live Demo**: [your-app.netlify.app](https://your-app.netlify.app)
-
+🔗 **Live Demo**:[https://aichatbot-b.netlify.app/]
 ---
 
 ## ✨ Features
