@@ -3,7 +3,7 @@ import Message from './Message'
 
 const SUGGESTIONS = [
   "Explain React hooks with examples",
-  "Write a Python function to sort a list",
+  "Write a python",
   "What is machine learning?",
   "Help me debug my JavaScript code",
   "Explain the difference between SQL and NoSQL",
